@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/deepin-espanol/.github/main/profile/logo.png" alt="Deepin en Español" width="180">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/deepin-espanol/.github/main/profile/logo-racoon-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/deepin-espanol/.github/main/profile/logo-racoon-light.png">
+  <img src="https://raw.githubusercontent.com/deepin-espanol/.github/main/profile/logo-racoon-light.png" alt="Deepin en Español" width="284">
+</picture>
 
 # Deepin en Español
 
