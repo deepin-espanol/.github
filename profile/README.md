@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/deepin-espanol.png" alt="Deepin en Español" width="120">
+<img src="https://raw.githubusercontent.com/deepin-espanol/.github/main/profile/logo.png" alt="Deepin en Español" width="180">
 
 # Deepin en Español
 
